@@ -1,0 +1,29 @@
+.close {
+  position: relative; overflow: hidden;
+  background: #0b0d0c;
+  border-top: 1px solid var(--c-line);
+  padding-block: clamp(5rem, 10vw, 9rem);
+}
+/* Green bar running the full width at the top edge */
+.close::before { content: ''; position: absolute; left: 0; top: 0; height: 4px; width: 100%; background: var(--c-green); transform-origin: left; }
+/* Hairline diamonds echoing the cube geometry of the Goldline mark */
+.close::after {
+  content: ''; position: absolute; right: -10vw; top: 50%; width: 46vw; aspect-ratio: 1;
+  border: 1px solid rgba(24, 166, 90, 0.22); transform: translateY(-50%) rotate(45deg);
+  box-shadow: inset 0 0 0 7vw transparent, 0 0 0 7vw rgba(24, 166, 90, 0.035);
+}
+.close__inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3rem clamp(3rem, 6vw, 6rem); align-items: end; }
+.close__title { margin-top: 1.75rem; font-size: clamp(2.5rem, 5.6vw, 5.5rem); line-height: 0.92; letter-spacing: var(--track-tight); }
+.close__title span { display: block; }
+.close__title span:last-child { color: var(--c-green); }
+.close__side { display: grid; gap: 1.75rem; justify-items: start; }
+.close__text { color: var(--c-text-2); font-size: var(--t-lede); line-height: 1.5; max-width: 34ch; }
+.close__lines { display: grid; gap: 0.6rem; padding-top: 1.5rem; border-top: 1px solid var(--c-line); width: 100%; }
+.close__lines li { display: flex; align-items: center; gap: 0.7rem; color: var(--c-text-2); }
+.close__lines svg { color: var(--c-green); }
+.close__lines a:hover { color: var(--c-text); }
+
+@media (max-width: 900px) {
+  .close__inner { grid-template-columns: minmax(0, 1fr); }
+  .close::after { width: 90vw; right: -55vw; }
+}

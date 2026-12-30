@@ -1,6 +1,6 @@
 .pr-facts { display: flex; gap: 2.5rem; }
 .pr-facts div { display: grid; gap: 0.35rem; padding-left: 1rem; border-left: 1px solid var(--c-line); }
-.pr-facts dd { font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 700; line-height: 1; }
+.pr-facts dd { font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 600; line-height: 1; }
 .pr-grid { padding-top: clamp(3rem, 6vw, 5rem); }
 
 .pr-index__head { display: grid; gap: 1.5rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
@@ -12,7 +12,7 @@
 }
 .pr-index__n { color: var(--c-green); font-size: 0.9375rem; padding-top: 0.35rem; }
 .pr-index__cat { display: grid; gap: 0.6rem; }
-.pr-index__cat h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); text-transform: uppercase; letter-spacing: -0.02em; }
+.pr-index__cat h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacing: -0.02em; }
 .pr-index__cat h3 a { transition: color var(--dur) var(--ease); }
 .pr-index__cat h3 a:hover { color: var(--c-green); }
 .pr-index__cat .meta { font-size: 0.6875rem; }

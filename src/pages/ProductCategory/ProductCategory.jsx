@@ -42,7 +42,15 @@ export default function ProductCategory() {
         n={n}
         title={cat.name}
         lede={cat.intro}
-        visual={cat.visual && <img src={cat.visual.src} width={cat.visual.width} height={cat.visual.height} alt={cat.visual.alt} fetchPriority="high" />}
+        visual={
+          cat.gallery ? (
+            <span className="phero__plate">
+              {cat.gallery.map((g) => <img key={g.src} src={g.src} width={g.width} height={g.height} alt={g.alt} />)}
+            </span>
+          ) : (
+            cat.visual && <img src={cat.visual.src} width={cat.visual.width} height={cat.visual.height} alt={cat.visual.alt} fetchPriority="high" />
+          )
+        }
         aside={
           <div className="pc-brands">
             <p className="meta">Brands</p>

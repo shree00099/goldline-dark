@@ -14,7 +14,7 @@
 .br-row__logo { display: grid; place-items: center; height: 96px; background: var(--c-plate); padding: 1rem; }
 .br-row__logo img { max-height: 58px; width: auto; filter: grayscale(1) contrast(1.15); opacity: 0.8; transition: filter 0.5s var(--ease), opacity 0.5s var(--ease); }
 .br-row:hover .br-row__logo img { filter: none; opacity: 1; }
-.br-row__copy h3 { font-size: 1.75rem; text-transform: uppercase; letter-spacing: -0.02em; }
+.br-row__copy h3 { font-size: 1.75rem; letter-spacing: -0.02em; }
 .br-row__copy p { margin-top: 0.4rem; color: var(--c-text-2); font-size: 0.9375rem; }
 .br-row__ask {
   font-family: var(--f-display); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
@@ -33,7 +33,7 @@
 .br-cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--c-line); border: 1px solid var(--c-line); }
 .br-card { background: var(--c-bg-2); padding: clamp(1.5rem, 2.5vw, 2rem); display: grid; gap: 0.75rem; align-content: start; min-height: 220px; transition: background-color var(--dur) var(--ease); }
 .br-card:hover { background: var(--c-surface); }
-.br-card__name { font-size: clamp(1.75rem, 2.6vw, 2.4rem); text-transform: uppercase; letter-spacing: -0.03em; }
+.br-card__name { font-size: clamp(1.75rem, 2.6vw, 2.4rem); letter-spacing: -0.03em; }
 .br-card__covers { color: var(--c-text-2); font-size: 0.9375rem; margin-bottom: auto; }
 .br-legal { margin-top: 2rem; font-size: 0.8125rem; color: var(--c-text-3); }
 

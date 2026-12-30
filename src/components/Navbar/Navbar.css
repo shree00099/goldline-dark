@@ -22,8 +22,8 @@
 .nav__link {
   position: relative; display: inline-flex; align-items: center; gap: 0.35rem;
   height: var(--nav-h); padding: 0 0.95rem;
-  font-family: var(--f-display); font-size: 0.8125rem; font-weight: 500;
-  text-transform: uppercase; letter-spacing: 0.1em;
+  font-family: var(--f-display); font-size: 0.9375rem; font-weight: 500;
+  letter-spacing: 0;
   color: var(--c-text-2);
   transition: color var(--dur) var(--ease);
 }
@@ -82,7 +82,9 @@
 .mega__visual { grid-column: 1 / -1; display: flex; align-items: center; height: 70px; margin-bottom: 0.75rem; }
 .mega__visual img { max-height: 62px; width: auto; max-width: 150px; object-fit: contain; transition: transform 0.6s var(--ease); }
 .mega__link:hover .mega__visual img { transform: scale(1.06); }
-.mega__visual--type { font-family: var(--f-display); font-size: 1.75rem; font-weight: 700; text-transform: uppercase; color: var(--c-line); letter-spacing: -0.02em; }
+.mega__visual--plate { gap: 4px; }
+.mega__visual--plate img { height: 62px; width: auto; max-width: none; background: #fff; }
+.mega__visual--type { font-family: var(--f-display); font-size: 1.75rem; font-weight: 600; text-transform: uppercase; color: var(--c-line); letter-spacing: -0.02em; }
 .mega__num { font-size: 0.8125rem; color: var(--c-green); padding-top: 2px; }
 .mega__name { font-family: var(--f-display); font-weight: 600; font-size: 1rem; line-height: 1.25; }
 .mega__sum { grid-column: 2; font-size: 0.8125rem; color: var(--c-text-2); line-height: 1.45; margin-top: 0.3rem; }
@@ -104,7 +106,7 @@
   width: 100%; display: flex; align-items: baseline; gap: 1rem;
   padding: 1.05rem 0; text-align: left;
   font-family: var(--f-display); font-size: clamp(1.75rem, 7.5vw, 2.4rem); font-weight: 600;
-  text-transform: uppercase; letter-spacing: -0.02em; line-height: 1;
+  letter-spacing: -0.02em; line-height: 1;
 }
 .sheet__link.active { color: var(--c-green); }
 .sheet__n { font-size: 0.8125rem; color: var(--c-green); letter-spacing: 0.04em; font-weight: 500; transform: translateY(-0.6em); }

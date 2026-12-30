@@ -26,9 +26,9 @@
 /* Oversized wordmark set in the display face, cropped by the footer edge */
 .foot__word {
   margin-top: clamp(3rem, 7vw, 5.5rem);
-  font-family: var(--f-display); font-weight: 700; text-transform: uppercase;
+  font-family: var(--f-display); font-weight: 600; text-transform: uppercase;
   font-size: clamp(4rem, 17.4vw, 17rem); line-height: 0.74; letter-spacing: -0.02em;
-  color: transparent; -webkit-text-stroke: 1px var(--c-line);
+  color: #151917;
   white-space: nowrap; user-select: none; margin-left: -0.04em;
 }
 .foot__bar {

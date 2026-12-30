@@ -18,9 +18,9 @@
 .plate:hover .plate__stage img { transform: scale(1.05); }
 .plate__stage--empty { background: var(--c-bg-2); border-bottom: 1px solid var(--c-line); }
 .plate__type {
-  font-family: var(--f-display); font-weight: 700; text-transform: uppercase;
+  font-family: var(--f-display); font-weight: 600;
   font-size: clamp(1.6rem, 2.6vw, 2.25rem); letter-spacing: -0.02em; text-align: center; line-height: 1;
-  color: transparent; -webkit-text-stroke: 1px #46514a;
+  font-weight: 400; color: #4a554d;
 }
 .plate__fig { position: absolute; top: 0.85rem; left: 0.95rem; font-size: 0.75rem; color: #5c665f; letter-spacing: 0.04em; }
 .plate__stage--empty .plate__fig { color: var(--c-text-3); }

@@ -2,6 +2,7 @@
  * Product categories (Concept 02 groups the old site's eight sections into six).
  * Order here is the order used in navigation and the catalogue.
  *
+ * `gallery` (computers, storage) holds catalogue photos shot on white, shown on a light ground.
  * `visual` is a transparent cut-out cropped from the original goldline.in banners. It sits
  * directly on the dark background. Categories without a suitable original image are
  * presented typographically: no stock or unrelated imagery.
@@ -15,7 +16,13 @@ export const categories = [
     intro:
       'Notebooks and all-in-one desktops for offices of every size, from a single workstation to a full team rollout, from HP, Dell and Lenovo.',
     brands: ['HP', 'Dell', 'Lenovo'],
-    visual: { src: '/images/crops/laptops.webp', width: 899, height: 356, alt: 'Two silver laptops, one open and one angled behind it' },
+    visual: null,
+    // Original catalogue photos (shot on white), shown at native size on a light ground.
+    gallery: [
+      { src: '/images/products/delllap1.jpg', width: 140, height: 180, alt: 'Dell laptop' },
+      { src: '/images/products/hpdes4.jpg', width: 140, height: 180, alt: 'HP all-in-one desktop' },
+      { src: '/images/products/len4.jpg', width: 140, height: 180, alt: 'Lenovo laptop' },
+    ],
   },
   {
     slug: 'printing',
@@ -35,7 +42,12 @@ export const categories = [
     intro:
       'Internal and portable hard drives, solid-state and hybrid drives, USB pen drives and microSD cards for backup, expansion and everyday data transfer.',
     brands: ['Seagate', 'SanDisk', 'Samsung', 'Sony', 'HP'],
-    visual: { src: '/images/crops/seagate-portable.webp', width: 210, height: 171, alt: 'Seagate portable hard drives in red, white, black and blue' },
+    visual: null,
+    gallery: [
+      { src: '/images/products/internal1.png', width: 148, height: 180, alt: 'Seagate internal hard drive' },
+      { src: '/images/products/external1.png', width: 148, height: 180, alt: 'Seagate portable hard drive' },
+      { src: '/images/products/internal4.png', width: 148, height: 180, alt: 'Seagate solid-state drive' },
+    ],
   },
   {
     slug: 'mobile-tablets',

@@ -18,40 +18,36 @@ function Hero() {
       <div className="hero__cols" aria-hidden="true"><span /><span /><span /><span /></div>
       <div className="container hero__inner">
         <div className="hero__copy">
-          <Label className="hero__eyebrow">Mumbai, India · Established {company.founded}</Label>
-          <h1 id="hero-title" className="hero__title" aria-label="Powering business. Connecting technology.">
-            <span className="hero__line"><span>Powering</span></span>
-            <span className="hero__line"><span>business.</span></span>
-            <span className="hero__line hero__line--indent"><span>Connecting</span></span>
-            <span className="hero__line hero__line--indent"><span className="accent">technology.</span></span>
+          <Label className="hero__eyebrow">Mumbai, India — Established {company.founded}</Label>
+          <h1 id="hero-title" className="hero__title" aria-label="Technology. Delivered with trust.">
+            <span className="hero__line" aria-hidden="true"><span>Technology.</span></span>
+            <span className="hero__line" aria-hidden="true"><span>Delivered with</span></span>
+            <span className="hero__line" aria-hidden="true"><span className="accent">Trust.</span></span>
           </h1>
-          <div className="hero__sub">
-            <p className="hero__lede">
-              Delivering genuine technology products and dependable distribution solutions to businesses for over three decades.
-            </p>
-            <div className="hero__ctas">
-              <Button to="/products" size="lg">Explore products</Button>
-              <Button to="/contact#enquiry" variant="outline" size="lg" arrow={false}>Talk to our team</Button>
-            </div>
+          <p className="hero__lede">
+            For over three decades, Goldline has connected businesses with genuine technology products and dependable
+            distribution solutions.
+          </p>
+          <div className="hero__ctas">
+            <Button to="/products" size="lg">Explore our products</Button>
+            <Button to="/contact#enquiry" variant="outline" size="lg" arrow={false}>Contact our team</Button>
           </div>
         </div>
 
-        <figure className="hero__stage">
-          <img
-            className="hero__img"
-            src="/images/crops/laptops.webp"
-            width="899"
-            height="356"
-            alt="Two silver business laptops from the Goldline product range"
-            fetchPriority="high"
-            decoding="async"
-          />
+        <figure className="hero__studio">
+          <div className="hero__stage">
+            <span className="hero__tag hero__tag--tl num">Fig. 01</span>
+            <span className="hero__tag hero__tag--tr">Original stock</span>
+            <div className="hero__set">
+            <img className="hero__p hero__p--mfp" src="/images/crops/hp-officejet.webp" width="382" height="266" alt="HP OfficeJet multifunction printer" fetchPriority="high" decoding="async" />
+            <img className="hero__p hero__p--drives" src="/images/crops/seagate-portable.webp" width="210" height="171" alt="Seagate portable hard drives" decoding="async" />
+            </div>
+          </div>
           <figcaption className="hero__cap">
-            <span className="num">Fig. 01</span>
-            <span>Computers &amp; laptops</span>
+            <span className="hero__cap-k">Printing · Storage · Computing</span>
+            <span>Original products, from the manufacturers that make them.</span>
           </figcaption>
         </figure>
-
       </div>
 
       <div className="hero__strip">
@@ -97,41 +93,34 @@ function Numbers() {
 /* ── C. About ────────────────────────────────────────────── */
 function About() {
   return (
-    <section className="section habout" aria-labelledby="habout-title">
+    <section className="section section--2 habout" aria-labelledby="habout-title">
       <div className="container habout__grid">
-        <Reveal className="habout__copy">
+        <Reveal className="habout__head">
           <Label n="01">About Goldline</Label>
           <h2 id="habout-title" className="habout__title">
             <span>Three decades.</span>{' '}
             <span>One standard.</span>{' '}
             <span className="accent">Genuine technology.</span>
           </h2>
-          <div className="habout__text">
-            <p className="lede">
-              Since {company.founded}, Goldline has supplied businesses with the technology they depend on: computing,
-              printing, storage, mobile devices and the consumables that keep them running.
-            </p>
+        </Reveal>
+        <Reveal className="habout__body" delay={120}>
+          <p className="habout__lead">
+            Since {company.founded}, Goldline has supplied businesses with the technology they depend on: computing,
+            printing, storage, mobile devices and the consumables that keep them running.
+          </p>
+          <div className="habout__cols">
             <p>
               We are a distributor, not a retailer. Products are sourced as original stock through established
-              manufacturer channels and held across {company.warehouses} warehouses, so orders can move from enquiry to
-              delivery without the uncertainty of the grey market.
+              manufacturer channels.
+            </p>
+            <p>
+              Ready stock is held across {company.warehouses} warehouses, so orders move from enquiry to delivery
+              without the uncertainty of the grey market.
             </p>
           </div>
-          <Button to="/about" variant="outline">About Goldline</Button>
-        </Reveal>
-
-        <Reveal as="figure" className="habout__panel" delay={120}>
-          <div className="habout__panel-head meta">
-            <span className="num">Fig. 02</span>
-            <span>Printing solutions</span>
-          </div>
-          <div className="habout__panel-stage reveal-img">
-            <img src="/images/crops/hp-officejet.webp" width="382" height="266" alt="HP OfficeJet multifunction printer" loading="lazy" decoding="async" />
-          </div>
-          <figcaption className="habout__panel-foot">
-            <span className="meta">Original stock</span>
-            <span>Supplied through manufacturer channels, with Goldline’s quality assurance behind every order.</span>
-          </figcaption>
+          <Link to="/about" className="hport__all">
+            More about Goldline <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" />
+          </Link>
         </Reveal>
       </div>
     </section>
@@ -141,7 +130,7 @@ function About() {
 /* ── D. Portfolio ────────────────────────────────────────── */
 function Portfolio() {
   return (
-    <section className="section section--2 hport" aria-labelledby="hport-title">
+    <section className="section section--paper hport" aria-labelledby="hport-title">
       <div className="container">
         <div className="hport__head">
           <Reveal>
@@ -210,7 +199,7 @@ function Standard() {
 /* ── F. Brands ───────────────────────────────────────────── */
 function Brands() {
   return (
-    <section className="section hbrands" aria-labelledby="hbrands-title">
+    <section className="section section--paper hbrands" aria-labelledby="hbrands-title">
       <div className="container">
         <div className="hbrands__head">
           <Reveal>
@@ -243,7 +232,7 @@ const reasons = [
 
 function Why() {
   return (
-    <section className="section section--2 hwhy" aria-labelledby="hwhy-title">
+    <section className="section hwhy" aria-labelledby="hwhy-title">
       <div className="container hwhy__grid">
         <div className="hwhy__head">
           <Label n="05">Why Goldline</Label>

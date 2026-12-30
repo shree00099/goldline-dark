@@ -35,7 +35,7 @@
 .eform__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .eform__wide { grid-column: 1 / -1; }
 .field { display: grid; gap: 0.45rem; }
-.field__label { font-family: var(--f-display); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--c-text-2); }
+.field__label { font-family: var(--f-display); font-size: 0.875rem; font-weight: 500; letter-spacing: 0; color: var(--c-text-2); }
 .field__req { color: var(--c-green); }
 .field__opt { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--c-text-3); font-family: var(--f-body); }
 .field input, .field textarea {

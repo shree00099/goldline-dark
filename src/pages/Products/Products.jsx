@@ -32,7 +32,7 @@ export default function Products() {
         }
       />
 
-      <section className="section pr-grid" aria-label="Product categories">
+      <section className="section section--paper pr-grid" aria-label="Product categories">
         <div className="container">
           <CategoryGrid headingLevel={2} showCount />
         </div>

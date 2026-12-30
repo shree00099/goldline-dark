@@ -15,6 +15,13 @@ const links = [
 ]
 
 function MegaVisual({ cat }) {
+  if (cat.gallery) {
+    return (
+      <span className="mega__visual mega__visual--plate" aria-hidden="true">
+        {cat.gallery.slice(0, 2).map((g) => <img key={g.src} src={g.src} alt="" width={g.width} height={g.height} loading="lazy" decoding="async" />)}
+      </span>
+    )
+  }
   if (!cat.visual) return <span className="mega__visual mega__visual--type" aria-hidden="true">{cat.short}</span>
   return (
     <span className="mega__visual" aria-hidden="true">

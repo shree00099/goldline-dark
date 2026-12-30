@@ -6,7 +6,7 @@
   padding: 0 1.5rem;
   font-family: var(--f-display);
   font-size: 0.8125rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.12em;
+  text-transform: uppercase; letter-spacing: 0.08em;
   line-height: 1.1; white-space: nowrap;
   border: 1px solid transparent; border-radius: var(--radius);
   overflow: hidden; isolation: isolate;

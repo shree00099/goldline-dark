@@ -5,32 +5,36 @@
 :root {
   color-scheme: dark;
 
-  /* ── Surfaces ── */
-  --c-bg: #101311;          /* page */
-  --c-bg-2: #171b18;        /* alternate sections */
-  --c-surface: #1d231f;     /* cards, panels */
-  --c-surface-2: #232a25;   /* hover state of a surface */
-  --c-line: #303832;        /* hairlines and borders */
-  --c-line-soft: #232a25;
+  /* ── Palette ── */
+  --p-charcoal: #101311;
+  --p-dark: #171b18;
+  --p-offwhite: #f3f3ef;
+  --p-white: #ffffff;
+  --p-green: #16834a;
+  --p-black: #0b0d0c;
 
-  /* ── Brand green ── */
-  --c-green: #18a65a;
-  --c-green-hi: #22c06b;    /* hover */
-  --c-green-deep: #0c5434;
-  --c-green-ink: #0a2e1d;   /* text on light-green surfaces */
+  /* ── Theme variables (default: charcoal). Sections switch theme with .theme-* classes. ── */
+  --c-bg: var(--p-charcoal);
+  --c-bg-2: var(--p-dark);
+  --c-surface: #1d221e;
+  --c-surface-2: #232924;
+  --c-line: #2c332e;
+  --c-text: #f4f5f2;
+  --c-text-2: #a3aaa4;
+  --c-text-3: #737a74;
+  --c-accent: #3cae6f;      /* green for small text on dark (legible tint of the brand green) */
+  --c-plate: var(--p-offwhite);
 
-  /* ── Text ── */
-  --c-text: #f4f6f4;
-  --c-text-2: #a1aaa3;
-  --c-text-3: #727b74;      /* decorative metadata only (not body copy) */
+  /* Brand green for fills: buttons, markers, the CTA band */
+  --c-green: var(--p-green);
+  --c-green-hi: #126e3e;
+  --c-on-green: #ffffff;
 
-  /* Light "specimen plate" for original product photos shot on white */
-  --c-plate: #e7ebe7;
-  --c-plate-2: #dfe4df;
-  --c-paper: #eef1ed;       /* off-white sections */
-  --c-paper-ink: #101311;
-  --c-paper-2: #5a625c;     /* secondary text on paper */
-  --c-paper-line: #d3d9d3;
+  /* Legacy names used by a few rules */
+  --c-paper: var(--p-offwhite);
+  --c-paper-ink: var(--p-charcoal);
+  --c-paper-2: #575d57;
+  --c-paper-line: #dedcd4;
 
   /* ── Type ── */
   --f-display: 'Space Grotesk Variable', 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
@@ -64,3 +68,30 @@
   --dur: 0.35s;
   --dur-slow: 0.9s;
 }
+
+/* ── Section themes ── */
+.theme-dark, .theme-black, .theme-charcoal {
+  color-scheme: dark;
+  --c-bg: var(--p-charcoal); --c-bg-2: var(--p-dark);
+  --c-surface: #1d221e; --c-surface-2: #232924; --c-line: #2c332e;
+  --c-text: #f4f5f2; --c-text-2: #a3aaa4; --c-text-3: #737a74;
+  --c-accent: #3cae6f; --c-plate: var(--p-offwhite);
+  --c-green: var(--p-green); --c-green-hi: #126e3e;
+}
+.theme-dark { --c-bg: var(--p-dark); --c-bg-2: var(--p-charcoal); }
+.theme-black { --c-bg: var(--p-black); }
+.theme-light, .theme-white {
+  color-scheme: light;
+  --c-bg: var(--p-offwhite); --c-bg-2: var(--p-white);
+  --c-surface: var(--p-white); --c-surface-2: #fafaf7;
+  --c-line: #dedcd4;
+  --c-text: var(--p-charcoal); --c-text-2: #575d57; --c-text-3: #858b85;
+  --c-accent: #12703f; --c-plate: var(--p-white);
+}
+.theme-white { --c-bg: var(--p-white); --c-bg-2: var(--p-offwhite); --c-surface: var(--p-offwhite); --c-surface-2: #ececE6; --c-line: #e3e2db; --c-plate: var(--p-offwhite); }
+.theme-green {
+  --c-bg: var(--p-green); --c-bg-2: #137a44; --c-surface: #137a44; --c-line: rgba(255, 255, 255, 0.26);
+  --c-text: #ffffff; --c-text-2: rgba(255, 255, 255, 0.84); --c-text-3: rgba(255, 255, 255, 0.66);
+  --c-accent: #ffffff; --c-green: var(--p-charcoal); --c-green-hi: #000000; --c-on-green: #ffffff;
+}
+[class*='theme-'] { background: var(--c-bg); color: var(--c-text); }

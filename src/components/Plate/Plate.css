@@ -26,17 +26,17 @@
 .plate__stage--empty .plate__fig { color: var(--c-text-3); }
 
 .plate__body { display: flex; flex-direction: column; gap: 0.55rem; padding: 1.35rem 1.35rem 1.4rem; flex: 1; }
-.plate__brand { color: var(--c-green); font-size: 0.6875rem; }
+.plate__brand { color: var(--c-accent); font-size: 0.6875rem; }
 .plate__name { font-size: 1.125rem; line-height: 1.25; letter-spacing: -0.005em; }
 .plate__desc { color: var(--c-text-2); font-size: 0.9rem; line-height: 1.55; }
 .plate__cta {
   margin-top: auto; padding-top: 1rem; align-self: flex-start;
   display: inline-flex; align-items: center; gap: 0.5rem;
-  font-family: var(--f-display); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
+  font-family: var(--f-display); font-size: 0.9375rem; font-weight: 500;
   color: var(--c-text); transition: color var(--dur) var(--ease);
 }
-.plate__cta svg { transition: transform var(--dur) var(--ease); color: var(--c-green); }
-.plate__cta:hover { color: var(--c-green); }
+.plate__cta svg { transition: transform var(--dur) var(--ease); color: var(--c-accent); }
+.plate__cta:hover { color: var(--c-accent); }
 .plate__cta:hover svg { transform: translateX(4px); }
 /* Whole card is clickable via the CTA */
 .plate__cta::after { content: ''; position: absolute; inset: 0; }

@@ -75,7 +75,6 @@ export default function About() {
             {milestones.map((m, i) => (
               <Reveal as="li" key={m.t} delay={i * 110} className="ab-line__item">
                 <span className="ab-line__k num">{m.k}</span>
-                <span className="ab-line__dot" aria-hidden="true" />
                 <h3>{m.t}</h3>
                 <p>{m.d}</p>
               </Reveal>
@@ -85,7 +84,7 @@ export default function About() {
       </section>
 
       {/* ── Mission & values ── */}
-      <section className="section section--2 ab-mission" aria-labelledby="mission-title">
+      <section className="section theme-light ab-mission" aria-labelledby="mission-title">
         <div className="container">
           <Label n="02">Mission &amp; values</Label>
           <h2 id="mission-title" className="visually-hidden">Our mission</h2>
@@ -108,7 +107,7 @@ export default function About() {
       </section>
 
       {/* ── Capabilities ── */}
-      <section className="section ab-cap" aria-labelledby="cap-title">
+      <section className="section theme-dark ab-cap" aria-labelledby="cap-title">
         <div className="container ab-cap__grid">
           <Reveal className="ab-cap__copy">
             <Label n="03">Distribution capabilities</Label>
@@ -128,7 +127,6 @@ export default function About() {
             <img className="ab-cap__mfp" src="/images/crops/samsung-mfp.webp" width="304" height="282" alt="Samsung laser multifunction printer" loading="lazy" decoding="async" />
             <img className="ab-cap__ta" src="/images/crops/canon-toner.webp" width="468" height="187" alt="Boxed original Canon toner cartridges" loading="lazy" decoding="async" />
             <img className="ab-cap__tb" src="/images/crops/samsung-toner.webp" width="316" height="232" alt="Boxed original Samsung toner cartridges" loading="lazy" decoding="async" />
-            <figcaption className="meta">Original hardware and supplies, held as ready stock</figcaption>
           </Reveal>
         </div>
 
@@ -167,7 +165,7 @@ export default function About() {
       </section>
 
       {/* ── Relationships ── */}
-      <section className="section ab-rel" aria-labelledby="rel-title">
+      <section className="section theme-white ab-rel" aria-labelledby="rel-title">
         <div className="container ab-rel__grid">
           <Reveal>
             <Label n="05">Customer relationships</Label>

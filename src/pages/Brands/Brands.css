@@ -10,25 +10,25 @@
   transition: background-color var(--dur) var(--ease);
 }
 .br-row:hover { background: var(--c-bg-2); }
-.br-row__n { color: var(--c-green); font-size: 0.875rem; }
+.br-row__n { color: var(--c-accent); font-size: 0.875rem; }
 .br-row__logo { display: grid; place-items: center; height: 96px; background: var(--c-plate); padding: 1rem; }
 .br-row__logo img { max-height: 58px; width: auto; filter: grayscale(1) contrast(1.15); opacity: 0.8; transition: filter 0.5s var(--ease), opacity 0.5s var(--ease); }
 .br-row:hover .br-row__logo img { filter: none; opacity: 1; }
 .br-row__copy h3 { font-size: 1.75rem; letter-spacing: -0.02em; }
 .br-row__copy p { margin-top: 0.4rem; color: var(--c-text-2); font-size: 0.9375rem; }
 .br-row__ask {
-  font-family: var(--f-display); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
+  font-family: var(--f-display); font-size: 0.875rem; font-weight: 500;
   padding: 0.75rem 1rem; border: 1px solid var(--c-line); transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
-.br-row__ask:hover { background: var(--c-green); border-color: var(--c-green); color: var(--c-bg); }
+.br-row__ask:hover { background: var(--p-green); border-color: var(--p-green); color: #fff; }
 
 .br-cats { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .br-cats a {
-  display: inline-block; font-family: var(--f-display); font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em;
-  padding: 0.3rem 0.55rem; border: 1px solid rgba(24, 166, 90, 0.45); color: var(--c-green);
+  display: inline-block; font-family: var(--f-display); font-size: 0.8125rem; font-weight: 500;
+  padding: 0.3rem 0.55rem; border: 1px solid var(--c-line); color: var(--c-accent);
   transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
 }
-.br-cats a:hover { background: var(--c-green); color: var(--c-bg); }
+.br-cats a:hover { background: var(--p-green); border-color: var(--p-green); color: #fff; }
 
 .br-cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--c-line); border: 1px solid var(--c-line); }
 .br-card { background: var(--c-bg-2); padding: clamp(1.5rem, 2.5vw, 2rem); display: grid; gap: 0.75rem; align-content: start; min-height: 220px; transition: background-color var(--dur) var(--ease); }

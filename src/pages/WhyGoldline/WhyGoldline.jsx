@@ -97,7 +97,7 @@ export default function WhyGoldline() {
 
       <div className="why-chapters">
         {chapters.map((c, i) => (
-          <section key={c.id} id={c.id} className={`why-ch ${i % 2 ? 'why-ch--alt' : ''}`} aria-labelledby={`${c.id}-title`}>
+          <section key={c.id} id={c.id} className={`why-ch ${i % 2 ? 'theme-light' : ''}`} aria-labelledby={`${c.id}-title`}>
             <div className="container why-ch__grid">
               <Reveal className="why-ch__num" aria-hidden="true">
                 <span className="num">{String(i + 1).padStart(2, '0')}</span>

@@ -42,15 +42,7 @@ export default function ProductCategory() {
         n={n}
         title={cat.name}
         lede={cat.intro}
-        visual={
-          cat.gallery ? (
-            <span className="phero__plate">
-              {cat.gallery.map((g) => <img key={g.src} src={g.src} width={g.width} height={g.height} alt={g.alt} />)}
-            </span>
-          ) : (
-            cat.visual && <img src={cat.visual.src} width={cat.visual.width} height={cat.visual.height} alt={cat.visual.alt} fetchPriority="high" />
-          )
-        }
+        visual={cat.visual && <img src={cat.visual.src} width={cat.visual.width} height={cat.visual.height} alt={cat.visual.alt} fetchPriority="high" />}
         aside={
           <div className="pc-brands">
             <p className="meta">Brands</p>
@@ -73,7 +65,7 @@ export default function ProductCategory() {
         </div>
       </nav>
 
-      <section className="section pc-list" aria-labelledby="lines-title">
+      <section className="section theme-light pc-list" aria-labelledby="lines-title">
         <div className="container">
           <div className="pc-list__head">
             <h2 id="lines-title" className="pc-list__title">Product lines <span className="num accent">({items.length})</span></h2>

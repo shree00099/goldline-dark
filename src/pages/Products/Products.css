@@ -10,11 +10,11 @@
   display: grid; grid-template-columns: 3.5rem minmax(0, 1fr) minmax(0, 1.5fr) auto; gap: 1.5rem; align-items: start;
   padding-block: 1.75rem; border-bottom: 1px solid var(--c-line);
 }
-.pr-index__n { color: var(--c-green); font-size: 0.9375rem; padding-top: 0.35rem; }
+.pr-index__n { color: var(--c-accent); font-size: 0.9375rem; padding-top: 0.35rem; }
 .pr-index__cat { display: grid; gap: 0.6rem; }
 .pr-index__cat h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacing: -0.02em; }
 .pr-index__cat h3 a { transition: color var(--dur) var(--ease); }
-.pr-index__cat h3 a:hover { color: var(--c-green); }
+.pr-index__cat h3 a:hover { color: var(--c-accent); }
 .pr-index__cat .meta { font-size: 0.6875rem; }
 .pr-index__lines { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; padding-top: 0.2rem; }
 .pr-index__lines a {

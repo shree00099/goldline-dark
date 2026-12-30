@@ -10,7 +10,7 @@ import { enquiryHref } from '../../lib/links'
 import './Brands.css'
 
 function CategoryLinks({ slugs }) {
-  if (!slugs.length) return null
+  if (!slugs.length) return <span className="br-cats" />
   return (
     <ul className="br-cats">
       {slugs.map((s) => {
@@ -42,7 +42,7 @@ export default function Brands() {
         }
       />
 
-      <section className="section br-auth" aria-labelledby="auth-title">
+      <section className="section theme-white br-auth" aria-labelledby="auth-title">
         <div className="container">
           <div className="br-head">
             <Label n="01">Authorised distribution</Label>
@@ -71,7 +71,7 @@ export default function Brands() {
         </div>
       </section>
 
-      <section className="section section--2 br-port" aria-labelledby="port-title">
+      <section className="section theme-dark br-port" aria-labelledby="port-title">
         <div className="container">
           <div className="br-head">
             <Label n="02">Also in our range</Label>

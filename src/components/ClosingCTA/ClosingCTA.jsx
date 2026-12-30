@@ -12,7 +12,7 @@ export default function ClosingCTA({
 }) {
   const lines = Array.isArray(title) ? title : [title]
   return (
-    <section className="close" aria-labelledby="close-title">
+    <section className="close theme-green" aria-labelledby="close-title">
       <div className="container close__inner">
         <Reveal className="close__copy">
           <Label>Start a conversation</Label>

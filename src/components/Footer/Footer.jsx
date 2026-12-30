@@ -16,7 +16,7 @@ const nav = [
 export default function Footer() {
   const social = company.social.filter((s) => s.enabled)
   return (
-    <footer className="foot">
+    <footer className="foot theme-black">
       <div className="container">
         <div className="foot__top">
           <div className="foot__brand">
@@ -62,8 +62,6 @@ export default function Footer() {
             )}
           </div>
         </div>
-
-        <p className="foot__word" aria-hidden="true">Goldline</p>
 
         <div className="foot__bar">
           <p>© {currentYear} {company.legalName}. All rights reserved.</p>

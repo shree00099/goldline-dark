@@ -55,7 +55,7 @@ export default function Contact() {
         lede="Speak to us directly, or send an enquiry and we’ll come back to you with availability and next steps."
       />
 
-      <section className="contact" aria-label="Contact details and enquiry form">
+      <section className="contact theme-light" aria-label="Contact details and enquiry form">
         <div className="container contact__grid">
           <aside className="contact__info">
             <div className="cblock">

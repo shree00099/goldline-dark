@@ -32,13 +32,13 @@ export default function Products() {
         }
       />
 
-      <section className="section section--paper pr-grid" aria-label="Product categories">
+      <section className="section theme-light pr-grid" aria-label="Product categories">
         <div className="container">
           <CategoryGrid headingLevel={2} showCount />
         </div>
       </section>
 
-      <section className="section section--2 pr-index" aria-labelledby="index-title">
+      <section className="section theme-dark pr-index" aria-labelledby="index-title">
         <div className="container">
           <div className="pr-index__head">
             <Label>Catalogue index</Label>

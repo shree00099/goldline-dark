@@ -71,15 +71,22 @@ To add a product line, add an entry to `src/data/products.js`.
 
 ## Concept 02: design system
 
-- **Palette** (`src/styles/tokens.css`): page `#101311`, alternate sections `#171B18`, surfaces `#1D231F`, hairlines `#303832`, text `#F4F6F4` / `#A1AAA3`, green `#18A65A` and deep green `#0C5434`. Green is used for actions, labels, index numbers and key figures. Home and About each have one full-green section: the genuine-products statement.
-- **Type:** Space Grotesk in sentence case for headings, weights 300/400/500/600 only, and small letter-spaced labels for metadata. Inter is used for reading text. Light-weight numerals act as section markers. Outlined text was removed, because the variable font's overlapping contours showed through.
-- **Structure:** faint four-column architectural rules behind the hero blocks, hairline grids, numbered sections ("01 — About Goldline"), and small "Fig." captions that tie the imagery to a spec-sheet feel.
-- **Hero (design correction, Dec 2026):** "Technology. Delivered with Trust." in sentence case at a controlled size, with a split composition. Copy sits on charcoal, and the HP OfficeJet and Seagate drive cut-outs stand on an off-white studio panel that runs to the screen edge. Both are shown at no more than native size. The laptop banner (purple screen) is no longer used anywhere.
-- **Section rhythm:** charcoal hero, numbers, About on a dark tone, product catalogue on off-white, green genuine-products statement, brands on off-white, Why Goldline on charcoal, black closing CTA. Column rules are kept faint and appear only in hero areas.
-- **Imagery:** the transparent banner cut-outs sit directly on the dark ground under a soft pool of light, with a drop shadow. Catalogue photos were shot on white, so they sit on light "specimen plates" (`--c-plate`) instead of being cut out badly. Nothing is shown larger than its native size.
-- **Logo:** the existing white-wordmark variant (`goldline-logo-light.png`); the green "G" mark is unchanged. Manufacturer logos sit on light tiles in greyscale, with colour returning on hover. They are not inverted, because several (HP, Samsung) would lose their artwork.
-- **Motion:** line-by-line headline reveals, a slide-in for the hero product, fade-ups on scroll, wipe-in fills on buttons, and hover zoom on products. There is no parallax, no glow and no scroll hijacking, and all of it is disabled under `prefers-reduced-motion`.
-- **Categories:** the old site's eight sections are grouped into the six the brief asks for. Printers and original ink/toner become *Printing Solutions*. Apple, Samsung and Lenovo devices become *Mobile & Tablets*. Targus and laptop/desktop accessories become *Accessories & Peripherals*. Microsoft licences and copier/specialty paper become *Business Technology*, which has no original imagery and is presented typographically.
+- **Palette** (`src/styles/tokens.css`): charcoal `#101311`, dark surface `#171B18`, warm off-white `#F3F3EF`, white `#FFFFFF` and Goldline green `#16834A`. On dark backgrounds, small green text uses a lighter tint (`#3CAE6F`) so it stays readable.
+- **Section themes:** each section sets its theme with one class (`theme-dark`, `theme-light`, `theme-white`, `theme-green`, `theme-black`; the default is charcoal). Components read theme variables, so the same card or list works on any background.
+- **Homepage rhythm:**
+  - Hero on charcoal, with the products on a flat off-white half.
+  - Introduction on off-white.
+  - Numbers on the dark surface.
+  - Product catalogue on off-white.
+  - "Original is the only standard" on charcoal, with toner product imagery.
+  - Brands on white.
+  - Why Goldline on the dark surface.
+  - Closing call to action on green.
+  - Footer on near-black.
+- **No background grid or patterns:** there are no column rules, grid overlays, glows or decorative shapes anywhere. Lines appear only as component boundaries: navigation, catalogue divisions, statistics, footer columns and list rows.
+- **Type:** Space Grotesk in sentence case for headings, Inter for reading text, weights 300 to 600. Labels and buttons are in sentence case too.
+- **Imagery:** banner cut-outs stand directly on the background with a soft shadow. Catalogue photos shot on white sit on white or off-white. Nothing is shown larger than its native size. The laptop banner (purple screen) is not used.
+- **Categories:** the old site's eight sections are grouped into six. Printers plus original ink and toner make *Printing Solutions*. Apple, Samsung and Lenovo devices make *Mobile & Tablets*. Targus plus accessories make *Accessories & Peripherals*. Microsoft licences plus copier and specialty paper make *Business Technology*.
 
 ## Shared design decisions
 

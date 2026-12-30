@@ -8,7 +8,7 @@ import './CategoryGrid.css'
 /**
  * Asymmetric category showcase, designed for an off-white section.
  * Wide original cut-outs get wide cells; categories with catalogue photos show them
- * side by side at native size; the category without original imagery is a typographic band.
+ * side by side at native size; the category without original imagery is a dark text band.
  */
 const layout = ['feature', 'tall', 'third', 'third', 'third', 'band']
 
@@ -27,7 +27,7 @@ function Visual({ c }) {
       </span>
     )
   }
-  return <span className="cgrid__word" aria-hidden="true">Licences<span> / </span>Paper</span>
+  return null
 }
 
 export default function CategoryGrid({ headingLevel = 3, showCount = false }) {
@@ -35,7 +35,7 @@ export default function CategoryGrid({ headingLevel = 3, showCount = false }) {
   return (
     <ul className="cgrid">
       {categories.map((c, i) => (
-        <Reveal as="li" key={c.slug} className={`cgrid__cell cgrid__cell--${layout[i]} reveal--inner`} delay={(i % 3) * 90}>
+        <Reveal as="li" key={c.slug} className={`cgrid__cell cgrid__cell--${layout[i]} reveal--inner${layout[i] === 'band' ? ' theme-dark' : ''}`} delay={(i % 3) * 90}>
           <Link to={`/products/${c.slug}`} className="cgrid__link">
             <span className="cgrid__top">
               <span className="cgrid__n num">{String(i + 1).padStart(2, '0')}</span>

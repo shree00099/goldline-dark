@@ -15,10 +15,9 @@ import './Home.css'
 function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <div className="hero__cols" aria-hidden="true"><span /><span /><span /><span /></div>
       <div className="container hero__inner">
         <div className="hero__copy">
-          <Label className="hero__eyebrow">Mumbai, India — Established {company.founded}</Label>
+          <Label className="hero__eyebrow">Mumbai, India · Established {company.founded}</Label>
           <h1 id="hero-title" className="hero__title" aria-label="Technology. Delivered with trust.">
             <span className="hero__line" aria-hidden="true"><span>Technology.</span></span>
             <span className="hero__line" aria-hidden="true"><span>Delivered with</span></span>
@@ -34,19 +33,13 @@ function Hero() {
           </div>
         </div>
 
-        <figure className="hero__studio">
+        <figure className="hero__studio theme-light">
           <div className="hero__stage">
-            <span className="hero__tag hero__tag--tl num">Fig. 01</span>
-            <span className="hero__tag hero__tag--tr">Original stock</span>
             <div className="hero__set">
             <img className="hero__p hero__p--mfp" src="/images/crops/hp-officejet.webp" width="382" height="266" alt="HP OfficeJet multifunction printer" fetchPriority="high" decoding="async" />
             <img className="hero__p hero__p--drives" src="/images/crops/seagate-portable.webp" width="210" height="171" alt="Seagate portable hard drives" decoding="async" />
             </div>
           </div>
-          <figcaption className="hero__cap">
-            <span className="hero__cap-k">Printing · Storage · Computing</span>
-            <span>Original products, from the manufacturers that make them.</span>
-          </figcaption>
         </figure>
       </div>
 
@@ -72,12 +65,12 @@ const figures = [
 
 function Numbers() {
   return (
-    <section className="numbers" aria-label="Goldline in numbers">
+    <section className="numbers theme-dark" aria-label="Goldline in numbers">
       <div className="container">
         <dl className="numbers__row">
           {figures.map((f, i) => (
             <Reveal key={f.label} className="numbers__cell" delay={i * 80}>
-              <dt className="meta"><span className="accent num">{String(i + 1).padStart(2, '0')}</span>{f.label}</dt>
+              <dt className="numbers__label">{f.label}</dt>
               <dd className="numbers__value num">
                 {f.value.startsWith('0') ? <><span className="numbers__dim">0</span>{f.value.slice(1)}</> : f.value}
                 {f.suffix && <span className="accent">{f.suffix}</span>}
@@ -93,10 +86,10 @@ function Numbers() {
 /* ── C. About ────────────────────────────────────────────── */
 function About() {
   return (
-    <section className="section section--2 habout" aria-labelledby="habout-title">
+    <section className="section theme-light habout" aria-labelledby="habout-title">
       <div className="container habout__grid">
         <Reveal className="habout__head">
-          <Label n="01">About Goldline</Label>
+          <Label>About Goldline</Label>
           <h2 id="habout-title" className="habout__title">
             <span>Three decades.</span>{' '}
             <span>One standard.</span>{' '}
@@ -130,11 +123,11 @@ function About() {
 /* ── D. Portfolio ────────────────────────────────────────── */
 function Portfolio() {
   return (
-    <section className="section section--paper hport" aria-labelledby="hport-title">
+    <section className="section theme-light hport" aria-labelledby="hport-title">
       <div className="container">
         <div className="hport__head">
           <Reveal>
-            <Label n="02">Product portfolio</Label>
+            <Label>Product portfolio</Label>
             <h2 id="hport-title" className="hport__title">Technology that keeps business moving.</h2>
           </Reveal>
           <Reveal className="hport__aside" delay={100}>
@@ -166,7 +159,7 @@ function Standard() {
       <div className="container">
         <div className="standard__grid">
           <Reveal className="standard__copy">
-            <Label n="03" tone="on-green">The Goldline standard</Label>
+            <Label>The Goldline standard</Label>
             <h2 id="standard-title" className="standard__title">
               <span>Original</span>{' '}
               <span>is the only</span>{' '}
@@ -178,8 +171,8 @@ function Standard() {
             </p>
           </Reveal>
           <Reveal as="figure" className="standard__figure" delay={120}>
-            <img src="/images/crops/hp-toner-range.webp" width="486" height="276" alt="Boxed original HP LaserJet toner cartridges" loading="lazy" decoding="async" />
-            <figcaption className="meta">Original HP LaserJet toner · Fig. 03</figcaption>
+            <img src="/images/crops/canon-toner.webp" width="468" height="187" alt="Boxed original Canon toner cartridges" loading="lazy" decoding="async" />
+            <img className="standard__second" src="/images/crops/samsung-toner.webp" width="316" height="232" alt="Boxed original Samsung toner cartridges" loading="lazy" decoding="async" />
           </Reveal>
         </div>
         <ol className="standard__list">
@@ -199,11 +192,11 @@ function Standard() {
 /* ── F. Brands ───────────────────────────────────────────── */
 function Brands() {
   return (
-    <section className="section section--paper hbrands" aria-labelledby="hbrands-title">
+    <section className="section theme-white hbrands" aria-labelledby="hbrands-title">
       <div className="container">
         <div className="hbrands__head">
           <Reveal>
-            <Label n="04">Brand relationships</Label>
+            <Label>Brand relationships</Label>
             <h2 id="hbrands-title" className="hbrands__title">Connected to the brands that move business forward.</h2>
           </Reveal>
           <Reveal delay={100} className="hbrands__aside">
@@ -232,10 +225,10 @@ const reasons = [
 
 function Why() {
   return (
-    <section className="section hwhy" aria-labelledby="hwhy-title">
+    <section className="section theme-dark hwhy" aria-labelledby="hwhy-title">
       <div className="container hwhy__grid">
         <div className="hwhy__head">
-          <Label n="05">Why Goldline</Label>
+          <Label>Why Goldline</Label>
           <h2 id="hwhy-title" className="hwhy__title">Why businesses choose Goldline.</h2>
           <Button to="/why-goldline" variant="outline">Why Goldline</Button>
         </div>
@@ -284,8 +277,8 @@ export default function Home() {
       />
       <OrganizationJsonLd />
       <Hero />
-      <Numbers />
       <About />
+      <Numbers />
       <Portfolio />
       <Standard />
       <Brands />

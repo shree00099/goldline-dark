@@ -7,6 +7,6 @@
 .nf__cats { border-top: 1px solid var(--c-line); padding-top: 1.25rem; }
 .nf__cats ul { list-style: none; padding: 0; margin-top: 1rem; }
 .nf__cats a { display: flex; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--c-line); font-family: var(--f-display); font-weight: 500; transition: color var(--dur) var(--ease), padding var(--dur) var(--ease); }
-.nf__cats a .num { color: var(--c-green); font-size: 0.8125rem; padding-top: 0.15rem; }
-.nf__cats a:hover { color: var(--c-green); padding-left: 0.5rem; }
+.nf__cats a .num { color: var(--c-accent); font-size: 0.8125rem; padding-top: 0.15rem; }
+.nf__cats a:hover { color: var(--c-accent); padding-left: 0.5rem; }
 @media (max-width: 860px) { .nf__grid { grid-template-columns: minmax(0, 1fr); } }

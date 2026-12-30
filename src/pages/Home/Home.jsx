@@ -33,7 +33,7 @@ function Hero() {
           </div>
         </div>
 
-        <figure className="hero__studio theme-light">
+        <figure className="hero__studio">
           <div className="hero__stage">
             <div className="hero__set">
             <img className="hero__p hero__p--mfp" src="/images/crops/hp-officejet.webp" width="382" height="266" alt="HP OfficeJet multifunction printer" fetchPriority="high" decoding="async" />

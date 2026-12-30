@@ -74,7 +74,7 @@ To add a product line, add an entry to `src/data/products.js`.
 - **Palette** (`src/styles/tokens.css`): charcoal `#101311`, dark surface `#171B18`, warm off-white `#F3F3EF`, white `#FFFFFF` and Goldline green `#16834A`. On dark backgrounds, small green text uses a lighter tint (`#3CAE6F`) so it stays readable.
 - **Section themes:** each section sets its theme with one class (`theme-dark`, `theme-light`, `theme-white`, `theme-green`, `theme-black`; the default is charcoal). Components read theme variables, so the same card or list works on any background.
 - **Homepage rhythm:**
-  - Hero on charcoal, with the products on a flat off-white half.
+  - Hero on one continuous charcoal background: the HP OfficeJet and Seagate drive cut-outs sit on it under a faint spotlight with a soft contact shadow, with no panel and no dividing line.
   - Introduction on off-white.
   - Numbers on the dark surface.
   - Product catalogue on off-white.
